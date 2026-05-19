@@ -1,0 +1,693 @@
+*{
+    margin: 0%;
+    padding: 0%;
+
+}
+html,body{
+    width: 100%;
+    min-height: 100%;
+}
+
+#header1{
+    display: flex;
+    justify-content: space-between;
+    padding:  50px 100px 10px 100px;
+    font-family: google sans;
+    
+
+}
+#border1{
+    margin-top: 20px;
+    background-color: lightgray;
+    width: 85% ;
+    height: 1px;
+    margin-left: 110px;
+}
+
+#nav{
+    display: flex;
+    gap: 50px;
+
+
+}
+
+#num1{
+    background-color: #edded5;
+    border-radius: 20px;
+    padding: 2px;
+}
+
+#but1{
+    
+    background-color: #edded5;
+    border-radius: 20px;
+    padding:  0px 5px;
+    border: none;
+    
+    
+
+}
+
+#but3{
+    margin-top: -10px;
+}
+#header2{
+    display: flex;
+    gap: 20px;
+}
+
+#but2{
+    
+    background-color: white;
+    border-radius: 20px;
+    padding: 10px 10px;
+
+}
+#but2:hover{
+     color: white;
+    background-color: black;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    font-family: google sans;
+    gap: 20px;
+    padding: 150px 50px 10px 100px;
+}
+#text1{
+    font-size: 100px;
+}
+#text2{
+    font-size: 20px;
+}
+#text3{
+    margin-top: 15px;
+}
+#but4{
+    background-color: black;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 50px;
+    font-size: 17px;
+}
+
+#logoanime{
+    margin-top: 100px;
+    display: flex;
+    gap: 100px;
+    
+    animation-name: logo;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+
+}
+
+@keyframes logo {
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-100%);
+    }
+    
+}
+
+main1{
+    margin-top: 70px;
+    font-family: google sans;
+    display: flex;
+    justify-content: space-evenly;
+    
+    
+}
+.one{
+    background-color: #f4f4f5;
+    padding: 50px;
+}
+.top{
+    font-size: 25px;
+    font-weight: 200;
+}
+.middle{
+    padding: 20px 0px 0px ;
+    color: rgb(122, 120, 120);
+}
+.end{
+    padding-top: 40px;
+    text-decoration: underline;
+}
+#main1f{
+    margin-top: 100px;
+    font-size: 10px;
+    margin-left: 70px;
+}
+#border2{
+    margin-top: 10px;
+    background-color: lightgray;
+    width: 92% ;
+    height: 1px;
+    margin-left:70px
+  
+}
+#top1{
+    display: flex;
+    justify-content:space-between ;
+    padding: 50px 70px 50px 65px;
+    font-family: google sans;
+}
+
+#left1{
+    font-size:50px ;
+
+}
+#but5{
+    padding: 15px 25px;
+    border-radius: 30px;
+    background-color: white;
+}
+#but5:hover{
+    color: white;
+    background-color: black;
+}
+
+#big1{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 70px;
+    
+}
+
+/* Container that holds both text sections side-by-side */
+#big-text-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 70px 50px 70px; /* Matches the 70px left/right padding of your images */
+    font-family: 'google sans', sans-serif;
+    font-size: 20px;
+}
+
+/* Styles both text blocks to perfectly match the image widths above them */
+#big1t, #big2t {
+    display: flex;
+    justify-content: space-between; /* Pushes the title to the left, and button to the right */
+    align-items: center;
+    width: 650px; /* Exactly matches the 650px width of your images */
+}
+
+.bigbut{
+background-color: white;
+padding: 5px 10px;
+border-radius: 30px;
+}
+
+.bigbut:hover{
+    background-color: black;
+    color: white;
+}
+#big3{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 70px;
+    
+}
+
+#footer2{
+    margin-top: 60px;
+    font-size: 13px;
+    margin-left: 70px;
+}
+#border3{
+    margin-top: 10px;
+    background-color: lightgray;
+    width: 92% ;
+    height: 1px;
+    margin-left:70px
+  
+}
+
+main3{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    font-family: google sans;
+    gap:  30px ;
+    margin-top: 80px;
+    text-align: left;
+    margin-left: 30px;
+
+}
+.block{
+    width:250px ; height:350px;
+    padding: 30px 0px 0px 50px;
+}
+
+
+.upper{
+    font-size: 13px;
+    margin-bottom: 200px;
+   
+}
+.upper1{
+    font-size: 13px;
+    margin-bottom: 230px;
+   
+}
+.lower{
+    font-size: 20px;
+    font-weight: 500;
+}
+#top1{
+    padding: 30px 70px 0px 0px;
+    font-size: 15px;
+}
+#top2{
+    padding-top: 40px;
+    font-size: 23px;
+}
+#top3{
+    margin-top: 110px;
+    padding: 20px 30px;
+    background-color: black;
+    color: white;
+    font-size: 15px;
+    border-radius: 30px;
+    margin-left: -5px;
+}
+
+#main4big{
+    margin-top: 120px;
+    font-size: 45px;
+    display: flex;
+    justify-content: center;
+}
+#flex1{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding-top: 50px;
+    padding-left: 200px;
+    font-size: 20px;
+    color: darkgray;
+}
+
+#footer6{
+    padding-left: 70px;
+    margin-top: 200px;
+    font-size: 15px;
+}
+#border5{
+    margin-top: 10px;
+    background-color: lightgray;
+    width: 92% ;
+    height: 1px;
+    margin-left:70px;
+}
+#flex4{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 70px 20px 70px;
+    font-family: google sans;
+}
+#header0{
+    font-size: 45px;
+}
+
+#but7{
+    padding: 15px 30px;
+    border-radius: 30px;
+    background-color: white;
+}
+#flex5{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 60px;
+    font-family: google sans;
+}
+
+.team{
+    width: 300px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+}
+#team0{
+    width: 300px;
+    height: 480px;
+    
+}
+#m51{
+    padding-top: 70px;
+    padding-left: 50px;
+    font-size: 15px;
+}
+#m52{
+    padding-top: 25px;
+    padding-left: 50px;
+    font-size: 25px;
+}
+#m53{
+    padding-top: 20px;
+    padding-left: 50px;
+    font-size: 13px;
+    color: darkgray;
+}
+
+#m54{
+    margin-top: 100px;
+    margin-left: 50px;
+    font-size: 13px;
+    color: rgb(255, 255, 255);
+    background-color: black;
+    padding: 17px 35px;
+    border-radius: 30px;
+}
+
+/* Wraps the gray image box and the text row together */
+.team-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Adds space between the image and the name */
+}
+
+/* Aligns the name to the left and button to the right */
+.team-bottom {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.team-name {
+    font-size: 18px;
+}
+
+/* Styles the button and prepares the hover animation */
+.team-btn {
+    background-color: white;
+    border: 1px solid black;
+    padding: 5px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'google sans', sans-serif;
+    transition: 0.3s ease; /* Makes the color change smooth */
+}
+
+/* Turns the button black and text white on hover */
+.team-btn:hover {
+    background-color: black;
+    color: white;
+}
+
+.flex6{
+    padding-left: 300px;
+    padding-top: 170px;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    font-family: google sans;
+}
+.text1{
+    font-size: 27px;
+    font-weight: 500;
+}
+
+.text2{
+    padding-top: 50px;
+    font-size: 15px;
+}
+#border7{
+    margin-top: 50px;
+    background-color: lightgray;
+    width: 92% ;
+    height: 1px;
+    margin-left:70px;
+}
+.flex7{
+    padding-left: 300px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    font-family: google sans;
+}
+
+/* Replaces your old #l-end1 */
+#l-end1 {
+    width: 85%;
+    margin-top: 200px;
+    margin-left: 120px;
+    margin-bottom: 100px; 
+    display: flex;
+    padding: 100px 80px; 
+    box-sizing: border-box; /* Prevents padding from breaking the 85% width */
+    gap: 150px; /* Pushes the "contact" text and the main block apart */
+}
+
+/* Styles the small "contact" text on the left */
+.contact-label {
+    font-family: serif;
+    font-size: 16px;
+    padding-top: 25px; /* Aligns it visually with the top of the big heading */
+}
+
+/* Container for the right side elements */
+.contact-content {
+    display: flex;
+    flex-direction: column;
+    gap: 35px; /* Creates even spacing between the heading, paragraph, and button */
+}
+
+.contact-heading {
+    font-size: 65px;
+    font-family: serif; /* Matches the elegant font used in your image */
+    line-height: 1.2;
+    color: black;
+}
+
+
+
+.contact-subtext {
+    font-size: 22px;
+    font-family: serif;
+    line-height: 1.5;
+    color: black;
+}
+
+/* Styles the new button to match the design */
+.contact-btn {
+    background-color: black;
+    color: white;
+    padding: 15px 35px;
+    border-radius: 40px; /* Gives it the pill shape */
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: 'google sans', sans-serif;
+    transition: background-color 0.3s ease;
+}
+
+.contact-btn:hover {
+    background-color: #333;
+}
+
+#footerl{
+    font-family: google sans;
+    font-size: 15px;
+    margin-left: 120px;
+}
+#border8{
+    margin-top: 20px;
+    background-color: lightgray;
+    width: 85% ;
+    height: 1px;
+    margin-left:120px;
+}
+#flex10{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 105px 20px 120px;
+    font-family: google sans;
+}
+#rightt{
+    font-size: 45px;
+}
+
+#but10{
+    padding: 15px 30px;
+    border-radius: 30px;
+    background-color: white;
+}
+
+#flexend1{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-left: 15px;
+    font-family: google sans;
+    
+    
+}
+
+.ver0{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ver1{
+    font-weight: 500;
+    font-size: 18px;
+}
+
+/* Fixes the syntax error in your #flexend1 block that might break layout */
+#flexend1 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-left: 15px;
+    font-family: 'google sans', sans-serif;
+    flex-wrap: wrap; /* Fixed the empty flex-wrap property */
+}
+
+/* New Footer Layout */
+#flexendf {
+    font-family: 'google sans', sans-serif;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    padding: 100px 50px 80px 50px; /* Large top padding pushes it below the images */
+    background-color: white;
+}
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+    width: 180px; /* Gives uniform width to all columns */
+}
+
+/* Logo & Social Icons */
+.footer-logo {
+    margin-bottom: 40px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.icon-bg {
+    background-color: #f4f6f8; /* Light gray circular background */
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 16px;
+    color: black;
+    transition: background-color 0.3s ease;
+}
+
+.icon-bg:hover {
+    background-color: #e2e6ea;
+}
+
+/* Headings and Dividers */
+.footer-title {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: black;
+}
+
+.borderend {
+    height: 1px;
+    background-color: #eaeaea; /* Light gray line matching the image */
+    margin-bottom: 25px;
+    width: 100%;
+}
+
+/* Links */
+.verf {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: black;
+}
+
+.verf div {
+    cursor: pointer;
+}
+
+.verf div:hover {
+    text-decoration: underline;
+}
+
+/* The Black Pill Button */
+.more-templates-btn {
+    margin-top: 35px;
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-family: 'google sans', sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    width: max-content; /* Keeps the button exactly as wide as its text */
+    transition: background-color 0.3s ease;
+}
+
+.more-templates-btn:hover {
+    background-color: #333;
+}
+/* Bottom Footer Copyright Section */
+.footer-bottom-wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centers the border and text container */
+    padding-bottom: 40px;
+    background-color: white;
+}
+
+.footer-bottom-border {
+    width: 85%; /* Matches the width of your other borders */
+    height: 1px;
+    background-color: #eaeaea;
+    margin-bottom: 25px;
+}
+
+.footer-bottom-content {
+    width: 85%;
+    display: flex;
+    justify-content: space-between;
+    font-family: serif; /* The text in the image uses a serif font */
+    font-size: 14px;
+    color: #999; /* Light gray text color */
+}
+
+/* Styles the left side links (Pawel Gola & Webflow) */
+.footer-left .black-link {
+    color: black;
+    text-decoration: underline;
+    text-underline-offset: 3px; /* Pushes the underline down slightly */
+}
+
+/* Styles the right side links */
+.footer-right {
+    display: flex;
+    gap: 30px;
+}
+
+.footer-right a {
+    color: #999;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-right a:hover {
+    color: black;
+}
